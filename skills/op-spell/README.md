@@ -17,3 +17,5 @@ The skill is in [SKILL.md](SKILL.md).
 Method from the `reframe` and `sharpen` skills by Lauren Tan (@poteto), MIT licensed: https://github.com/cursor/plugins/tree/main/pstack/skills
 
 The two source skills are included in full under [sources/](sources/), combined and reworded in OP spell with a front end for dictated, heated input.
+
+Inspired by [xQc](https://kick.com/xqc)'s rant prompting and his conversation with Lauren Tan (@poteto).
